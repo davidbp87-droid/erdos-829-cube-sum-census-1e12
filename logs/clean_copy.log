@@ -1,0 +1,14 @@
+clean copy: /tmp/clean-829
+$ python3 verify.py
+counts.csv identities + pair formula: OK
+list_ge2.txt: 40426 entries verified directly
+pure-Python recomputation up to 1e9: OK
+PASS
+verify exit=0
+$ python3 negative_controls.py
+count incremented: verify exit=1 -> OK
+representation altered: verify exit=1 -> OK
+list entry deleted: verify exit=1 -> OK
+unmutated: verify exit=0 -> OK
+NEGATIVE CONTROLS PASS
+negative exit=0

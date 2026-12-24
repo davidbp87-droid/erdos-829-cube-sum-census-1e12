@@ -1,0 +1,5 @@
+count incremented: verify exit=1 -> OK
+representation altered: verify exit=1 -> OK
+list entry deleted: verify exit=1 -> OK
+unmutated: verify exit=0 -> OK
+NEGATIVE CONTROLS PASS

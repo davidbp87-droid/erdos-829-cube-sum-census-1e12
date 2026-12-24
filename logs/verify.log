@@ -1,0 +1,4 @@
+counts.csv identities + pair formula: OK
+list_ge2.txt: 40426 entries verified directly
+pure-Python recomputation up to 1e9: OK
+PASS
