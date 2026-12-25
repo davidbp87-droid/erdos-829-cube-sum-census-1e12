@@ -6,7 +6,7 @@
   remains open; this submission does not claim a complete solution and does
   not claim any prize.
 - **Result:** Exact census of unordered representations as a sum of two positive cubes up to 10^12: 40,426 integers with at least two representations, 236 with three, none with four or more; complete list included.
-- **Repository:** not yet published: GitHub repository creation was rate-limited on 2026-12-24 ("created too many repositories, too quickly"); local package ready to publish as davidbp87-droid/erdos-829-* (see batch record). Publication consent: yes.
+- **Repository:** https://github.com/davidbp87-droid/erdos-829-cube-sum-census-1e12. Publication consent: yes.
 - **Consent to publish:** yes. David Balsa authorises publication of this
   package (code, data, logs) under his name.
 - **AI disclosure:** This work was produced by Muse (Meta) Spark 1.3 with
